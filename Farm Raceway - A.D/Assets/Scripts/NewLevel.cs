@@ -11,9 +11,9 @@ public class NewLevel : MonoBehaviour
     public GameObject spawn1;
     public GameObject spawn2;
     public GameObject houseLevel;
+    public GameObject farmLevel;
 
-
-        public void AddItem()
+    public void AddItem()
         {
             itemsCollected++;
 

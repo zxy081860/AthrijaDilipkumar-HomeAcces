@@ -253,7 +253,7 @@ MonoBehaviour:
   - {fileID: 1092331019}
   - {fileID: 730409482}
   - {fileID: 85476980}
-  - {fileID: 1880959734}
+  - {fileID: 1270502781}
   backButton: {fileID: 478073027}
 --- !u!1 &30931200
 GameObject:
@@ -3385,12 +3385,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "CREDITS:\nGame Created By Athrija \nLow Poly Farm - JustCreate\nLow Poly
-    Farm Fruits and Vegtables -Esaulenko Katerina\nIsometric         City Starter
-    Lite - \rPica Trebax\nLow Poly Environment\r - Sky Den Games\nPOLY STYLE Platformer
-    Starter Pack\r - Batata Studio\nStylized House Interior\r - StylArts\nLite Farm
-    Pack Low Poly 3D Art by Gridness\r \t\t\t\t\t\t\t\t  - Gridness Studio\nStarlight
-    Rune - Helotype \n\n\n"
+  m_text: "CREDITS:\nLow Poly Farm Pack Lite- JustCreate\nLow poly Farm - Esaulenko
+    Katerina\nLow Poly Environment - Sky Den Games\nPOLY STYLE - Batata Studio \nStylized
+    House Interior - StylArts\nLite Farm Pack - Gridness Studio\nStarlight Rune -
+    Helotype \n\n\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: e1626153c425a6b4b95721bd2d5a7d30, type: 2}
   m_sharedMaterial: {fileID: -7820288258446883940, guid: e1626153c425a6b4b95721bd2d5a7d30, type: 2}
@@ -5959,7 +5957,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1270502782
 RectTransform:
   m_ObjectHideFlags: 0
